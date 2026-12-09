@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 
 import { extensionLinks } from "../utils/links";
 
-const paywallEnabled = true;
+const paywallEnabled = false;
 
 const DownloadLinks = () => {
     const [totalStats, setTotalStats] = useState({
